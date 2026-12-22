@@ -6,9 +6,9 @@
 
 Building grounded LLM workflows, static-analysis agents, and low-level EVM systems.
 
-[[https://img.shields.io/badge/LinkedIn-esqu4red-0A66C2?style=flat-square&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/esqu4red/)
-[[https://img.shields.io/badge/Email-abhijeetranjan390%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white]](mailto:abhijeetranjan390@gmail.com)
-[[https://img.shields.io/badge/GitHub-zySquared-181717?style=flat-square&logo=github&logoColor=white]](https://github.com/zySquared)
+<a href="https://www.linkedin.com/in/esqu4red/"><img src="https://img.shields.io/badge/LinkedIn-esqu4red-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:abhijeetranjan390@gmail.com"><img src="https://img.shields.io/badge/Email-abhijeetranjan390%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/zySquared"><img src="https://img.shields.io/badge/GitHub-zySquared-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -37,27 +37,20 @@ Building grounded LLM workflows, static-analysis agents, and low-level EVM syste
 ### Tech Stack
 
 **Languages**
-[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
-[https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black]
-[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white]
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
 
 **AI & Backend**
-[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white]
-[https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white]
-[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white]
-[https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white]
-[https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square]
-[https://img.shields.io/badge/FastMCP-000000?style=flat-square]
-[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white]
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" /> <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" alt="ChromaDB" /> <img src="https://img.shields.io/badge/FastMCP-000000?style=flat-square" alt="FastMCP" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
 
 **Web3 & Tooling**
-[https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white]
-[https://img.shields.io/badge/Foundry-000000?style=flat-square]
-[https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black]
-[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
+<p>
+  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" alt="Ethereum" /> <img src="https://img.shields.io/badge/Foundry-000000?style=flat-square" alt="Foundry" /> <img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
 
 ---
 
